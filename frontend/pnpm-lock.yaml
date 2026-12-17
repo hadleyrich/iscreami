@@ -187,7 +187,7 @@ importers:
     dependencies:
       '@tailwindcss/vite':
         specifier: ^4.3.2
-        version: 4.3.5(vite@8.4.2(@types/node@26.6.12)(jiti@2.7.0))
+        version: 4.3.5(vite@8.4.3(@types/node@26.6.12)(jiti@2.7.0))
       '@tanstack/react-query':
         specifier: ^5.101.2
         version: 5.108.7(@types/react@19.3.3)(react@19.3.1)
@@ -233,7 +233,7 @@ importers:
         version: typescript@7.0.2
       '@vitejs/plugin-react':
         specifier: ^6.0.3
-        version: 6.3.1(vite@8.4.2(@types/node@26.6.12)(jiti@2.7.0))
+        version: 6.3.1(vite@8.4.3(@types/node@26.6.12)(jiti@2.7.0))
       eslint:
         specifier: ^10.6.0
         version: 10.17.0(jiti@2.7.0)
@@ -254,7 +254,7 @@ importers:
         version: 8.75.0(@typescript/typescript6@6.0.2)(eslint@10.17.0(jiti@2.7.0))(typescript@7.0.2)
       vite:
         specifier: ^8.1.2
-        version: 8.4.2(@types/node@26.6.12)(jiti@2.7.0)
+        version: 8.4.3(@types/node@26.6.12)(jiti@2.7.0)
 
 packages:
 
@@ -1535,8 +1535,8 @@ packages:
   victory-vendor@38.2.0:
     resolution: {integrity: sha512-mgaQhuPudLlQ7EhCNbv2zjcr2NrLlaSB6dbcIk834E0wWuBcic4ROYZ+onNQS0o8MvHGm+RgiD8lyR2RgjH3og==}
 
-  vite@8.4.2:
-    resolution: {integrity: sha512-d4dCHvfwICKgIMhjM/z7jeDck0b8i/Wx+gXXKNPeJ/kWiwssd8b0euHVSV1AXPJfnT/WcTIaxsueWBemexUpzw==}
+  vite@8.4.3:
+    resolution: {integrity: sha512-mnTcDbQ162pSk9n/6RODI/jK0pz5CbqL23sIqwq6QUB3yseRLQZQX0lzrKP73vccwiE0aKCcI/WDQVX2dlp2Yg==}
     engines: {node: ^20.19.0 || >=22.12.0}
     hasBin: true
     peerDependencies:
@@ -1928,12 +1928,12 @@ snapshots:
       '@tailwindcss/oxide-win32-arm64-msvc': 4.3.5
       '@tailwindcss/oxide-win32-x64-msvc': 4.3.5
 
-  '@tailwindcss/vite@4.3.5(vite@8.4.2(@types/node@26.6.12)(jiti@2.7.0))':
+  '@tailwindcss/vite@4.3.5(vite@8.4.3(@types/node@26.6.12)(jiti@2.7.0))':
     dependencies:
       '@tailwindcss/node': 4.3.5
       '@tailwindcss/oxide': 4.3.5
       tailwindcss: 4.3.5
-      vite: 8.4.2(@types/node@26.6.12)(jiti@2.7.0)
+      vite: 8.4.3(@types/node@26.6.12)(jiti@2.7.0)
 
   '@tanstack/query-core@5.108.7': {}
 
@@ -2147,10 +2147,10 @@ snapshots:
     dependencies:
       '@typescript/old': typescript@6.0.3
 
-  '@vitejs/plugin-react@6.3.1(vite@8.4.2(@types/node@26.6.12)(jiti@2.7.0))':
+  '@vitejs/plugin-react@6.3.1(vite@8.4.3(@types/node@26.6.12)(jiti@2.7.0))':
     dependencies:
       '@rolldown/pluginutils': 1.1.2
-      vite: 8.4.2(@types/node@26.6.12)(jiti@2.7.0)
+      vite: 8.4.3(@types/node@26.6.12)(jiti@2.7.0)
 
   acorn-jsx@5.3.2(acorn@8.19.2):
     dependencies:
@@ -2748,7 +2748,7 @@ snapshots:
       d3-time: 3.1.1
       d3-timer: 3.0.2
 
-  vite@8.4.2(@types/node@26.6.12)(jiti@2.7.0):
+  vite@8.4.3(@types/node@26.6.12)(jiti@2.7.0):
     dependencies:
       lightningcss: 1.33.0
       picomatch: 4.0.7
